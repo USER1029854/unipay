@@ -1,0 +1,102 @@
+[
+  {
+    "inputs": [],
+    "name": "UNICARD_COLLATERAL_DEBT_REDUCTION_EXCEEDS_CURRENT_DEBT",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "UNICARD_COLLATERAL_ETH_NOT_NEEDED",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "UNICARD_COLLATERAL_EXCEEDS_ETH_VALUE",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "UNICARD_COLLATERAL_INSUFFICIENT_COLLATERAL",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "UNICARD_COLLATERAL_INSUFFICIENT_COLLATERAL_RATIO",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "UNICARD_COLLATERAL_INVALID_ETH_AMOUNT",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "UNICARD_COLLATERAL_INVALID_MINT_CALLER",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "UNICARD_COLLATERAL_INVALID_REPAY_TOKEN",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "UNICARD_CV_PROXY_INVALID_BET_AMOUNT",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "UNICARD_CV_PROXY_INVALID_ETH_AMOUNT",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "UNICARD_REGISTRY_CARD_ALREADY_DEACTIVATED",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "UNICARD_REGISTRY_CARD_ALREADY_OPENED",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "UNICARD_REGISTRY_CARD_NOT_OPENED",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "UNICARD_REGISTRY_INSUFFICIENT_BALANCE",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "UNICARD_REGISTRY_INSUFFICIENT_NATIVE_TOKEN_AMOUNT",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "UNICARD_REGISTRY_PAYMENT_TOKEN_NOT_ALLOWED",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "UNICARD_VAULT_CARD_NOT_INITIALIZED",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "UNICARD_VAULT_INSUFFICIENT_BALANCE",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "UNICARD_VAULT_INVALID_CARD_ID",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "UNICARD_VAULT_INVALID_HOLDER",
+    "type": "error"
+  }
+]
